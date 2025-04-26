@@ -1,4 +1,5 @@
-### Welcome to the Blu3Prints-Plugin wiki!
+Welcome to the Blu3Prints-Plugin wiki!
+
 # Features
 
 ### Blu3print Writer

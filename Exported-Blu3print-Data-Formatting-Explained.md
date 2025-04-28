@@ -35,9 +35,6 @@ Describes the perspective from which the body section was calculated
 - 0/1/2/3 - Blu3print is rotated 0 / 90 / 180 / 270 degrees clockwise from the direction it faces
 - 1+ - Scale of to multiply the dimensions of the BLu3print by
 
-### Complex Data Section (in development)
-Will be used to represent complex block data for things like stairs/slabs/redstone
-
 # Body
 Encoded structure of the blu3print e.g.
 - "B-" >> OAK_LOGS until, END OF ROW
@@ -45,3 +42,24 @@ Encoded structure of the blu3print e.g.
 - "B2A-" >> 2 OAK_LOGS and then AIR until, END OF ROW
 - "ACA|" >> AIR, OAK_PLANK, AIR until, END OF COLUMN
 - "-" >> AIR until, END OF ROW
+
+# Header V2 (in development will be the v2.0.0 release)
+
+### Complex Data Section (in development)
+**Will be used to represent complex block data for things like stairs/slabs/redstone e.g.**
+- A=f:w  >> A = FACING WEST
+- B=OAK_STAIRS
+- C=h:t  >> C = HALF TOP
+
+### Ingredients Map Section
+**Will reference Complex Data**
+- A=AIR
+- B=STONE
+- C=!ABC  >> C = OAK_STAIRS, FACING WEST, HALF TOP
+
+### Dimensions of Blu3print Section
+- Existing values ...
+
+### Perspective Information Section
+- Existing values ...
+- X:Y:Z - Scale of to multiply the dimensions of the BLu3print by e.g. 2:1:2

@@ -20,7 +20,6 @@
 
 ***
 ### While holding a completed Blu3print, you can interact by:
-* Blocks are always placed from the most northwest corner of the design (minimum x and z axis coordinate)
 * Using left click on a block to build the blu3print on top of that block
 * Using left click (while sneaking) on a block to build the blu3print from that block even if there are blocks in the way
 * Using right click on the air to print an explanation of the blu3print to chat like below

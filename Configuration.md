@@ -9,6 +9,9 @@ The configuration options in the `config.yml` file
 | blu3print.hologram-ttl | 10 (seconds) | Time in seconds before a hologram disappears after being placed |
 | blu3print.recipe.ingredients | PAPER, LAPIS_LAZULI, FEATHER | List of ingredients used in crafting the blu3print writer |
 | blu3print.ignored-materials | AIR, WATER, LAVA, GRASS | List of materials to ignore when building / placing blu3prints |
+| **Placement** | blu3print.placement.* | Config specific to placement options for Blu3prints |
+| *.alignment | center | Whether to place Blu3prints from the LEFT/RIGHT corner or CENTER |
+| *.relative | true | Enables placement of Blu3prints rotated relative to the direction in which the player is looking |
 | **Messaging** | blu3print.messaging.* | Fine tune messaging for the Blu3Print plugin |
 | *.free-placement-message.enabled | true | Enable free placement message |
 | *.force-placement-message.enabled | true | Enable force placement message |

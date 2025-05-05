@@ -34,6 +34,8 @@ Describes the perspective from which the body section was calculated
 - N/S/E/W/U/D - Blu3print faces the direction North, South, East, West, Up, Down
 - 0/1/2/3 - Blu3print is rotated 0 / 90 / 180 / 270 degrees clockwise from the direction it faces
 - 1+ - Scale of to multiply the dimensions of the BLu3print by
+> [!WARNING]
+> Scale will be removed from encoding as of version 2.0 and functionality will be moved to `/blu3print.config` command
 
 # Body
 Encoded structure of the blu3print e.g.
@@ -58,8 +60,7 @@ Encoded structure of the blu3print e.g.
 - C=!ABC  >> C = OAK_STAIRS, FACING WEST, HALF TOP
 
 ### Dimensions of Blu3print Section
-- Existing values ...
+- Existing values...
 
 ### Perspective Information Section
-- Existing values ...
-- X:Y:Z - Scale of to multiply the dimensions of the BLu3print by e.g. 2:1:2
+- Existing values without scale...

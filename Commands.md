@@ -17,6 +17,7 @@
 | `/blu3print.scale` | Blu3print | to double the scale of the blu3print |
 | `/blu3print.scale <scale>` | Blu3print | to set the scale of the blu3print |
 | `/blu3print.config <config keys>` | Blu3print | [See section below](#Config-command) |
+| `/blu3print.global <config keys>` | | [See config page](https://github.com/bl3rune/Blu3Prints-Plugin/wiki/Configuration) |
 
 # Config command
 Set / clear config using `/blu3print.config <key> <args[]>` while holding a blu3print

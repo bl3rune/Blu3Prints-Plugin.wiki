@@ -15,6 +15,7 @@ These can be edited in-game using the `/blu3print.global <config-key> <value>`
 | **Placement** | | blu3print.placement.* | Config specific to placement options for Blu3prints |
 | *.alignment | ALIGNMENT | center | Whether to place Blu3prints from the LEFT/RIGHT corner or CENTER |
 | *.relative | RELATIVE | true | Enables placement of Blu3prints rotated relative to the direction in which the player is looking |
+| *.force-place-penalty | FORCE_PLACE_PENALTY | true | global toggle for force placement penalty functionality |
 | **Messaging** | | blu3print.messaging.* | Fine tune messaging for the Blu3Print plugin |
 | *.free-placement-message.enabled | FREE_PLACEMENT_MESSAGE | true | Enable free placement message |
 | *.force-placement-message.enabled | FORCED_PLACEMENT_MESSAGE | true | Enable force placement message |
